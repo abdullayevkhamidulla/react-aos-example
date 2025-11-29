@@ -12,7 +12,7 @@ function App() {
     });
     AOS.refresh(); 
   }, []);
-
+  // react 
   return (
     <>
         <div data-aos="zoom-in-left" style={{
